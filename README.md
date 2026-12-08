@@ -38,7 +38,7 @@ Monochromia is filled with many widgets to make sure that it stays functional an
 - Links fully customizable by clicking the buttons at the top! 
 
 ### Local Storage System using JSONs 
-- Any changes made to the To Do List or Quick launch are instantly autosaved if any changes occur, leading to no progress lost when the app closes! 
+- Any changes made to the To-Do List or Quick Search are instantly autosaved if any changes occur, leading to no progress lost when the app closes! 
 - When opening the program, the states of the items within the To-Do List, and all the links will restore on the UI.
 
 ### Fractal Tree Visualizer 
@@ -55,16 +55,16 @@ Monochromia is filled with many widgets to make sure that it stays functional an
 - Utilizes GeoJS and Open-Meteo free keyless public APIs to instantly detect location via IP Address, and display current weather of your location! 
 
 ### Live Date and Clock
-- Utilizes Python's `time` library to display the live time, and date!
-- Time can swap between 24-hour format, and 12-hour format! 
+- Utilizes Python's `time` library to display the live time and date!
+- Time can swap between 24-hour format and 12-hour format! 
 
 ### PC Info
-- On Desktop, shows the PC Name, and OS version! 
+- On Desktop, shows the PC Name and OS version! 
 - On Laptop, also show battery information! 
 
 ### Pomodoro Timer
 - Creates a loop to simulate the Pomodoro Timer! 
-- Starts with a 25 minute timer, then a 5 minute timer for break, and repeats! 
+- Starts with a 25-minute timer, then a 5-minute timer for break, and repeats! 
 - Includes a "Start" and "Stop" button! 
 
 ### RAM/CPU Performance Checker
